@@ -1,0 +1,278 @@
+
+/* ========================================
+   LN ATELIER — GLOBAL DESIGN SYSTEM
+   ======================================== */
+
+/* 1. Brand colors and global variables */
+:root {
+    --color-wine: #4A1829;
+    --color-champagne: #C5A16B;
+    --color-ivory: #F3EBDD;
+    --color-charcoal: #171416;
+    --color-antique-rose: #B98D83;
+    --color-white: #FFFFFF;
+
+    --font-heading: 'Cormorant Garamond', serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    --container-width: 1280px;
+    --transition: 0.3s ease;
+}
+
+/* 2. Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-charcoal);
+    background-color: var(--color-ivory);
+    line-height: 1.6;
+}
+
+/* 3. Typography */
+h1,
+h2,
+h3,
+h4 {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+h1 {
+    font-size: clamp(3rem, 7vw, 6rem);
+}
+
+h2 {
+    font-size: clamp(2.2rem, 4vw, 3.5rem);
+}
+
+p {
+    font-size: 1rem;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* 4. Images and buttons */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+button {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* 5. Layout */
+.container {
+    width: min(90%, var(--container-width));
+    margin-inline: auto;
+}
+
+.section {
+    padding: 5rem 0;
+}
+
+/* 6. Primary button */
+.btn {
+    display: inline-block;
+    padding: 0.9rem 2rem;
+    background-color: var(--color-wine);
+    color: var(--color-white);
+    border: 1px solid var(--color-wine);
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.75rem;
+    transition: var(--transition);
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--color-wine);
+}
+
+/* 7. Responsive adjustments */
+@media (max-width: 768px) {
+    .section {
+        padding: 3.5rem 0;
+    }
+}
+
+/* ========================================
+   HEADER — LN ATELIER
+   ======================================== */
+
+.header {
+    width: 100%;
+    background-color: var(--color-ivory);
+    border-bottom: 1px solid rgba(74, 24, 41, 0.15);
+    position: relative;
+    z-index: 10;
+}
+
+.header-content {
+    min-height: 95px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+/* Brand name */
+.brand {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--color-wine);
+    white-space: nowrap;
+}
+
+.brand span {
+    font-family: var(--font-body);
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    display: block;
+    text-align: center;
+    margin-top: -0.4rem;
+}
+
+/* Navigation */
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+}
+
+.navigation a,
+.cart-link {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    transition: color var(--transition);
+}
+
+.navigation a:hover,
+.cart-link:hover {
+    color: var(--color-champagne);
+}
+
+.cart-count {
+    color: var(--color-champagne);
+    margin-left: 0.25rem;
+}
+
+/* ========================================
+   HERO SECTION
+   ======================================== */
+
+.hero {
+    min-height: 650px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 5rem 1.5rem;
+
+    background:
+        linear-gradient(
+            rgba(23, 20, 22, 0.45),
+            rgba(23, 20, 22, 0.45)
+        ),
+        linear-gradient(
+            135deg,
+            #4A1829,
+            #171416
+        );
+
+    color: var(--color-ivory);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-eyebrow {
+    color: var(--color-champagne);
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.04em;
+}
+
+.hero-description {
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: 0.08em;
+    margin-bottom: 2.5rem;
+    color: var(--color-ivory);
+}
+
+.hero .btn {
+    background-color: var(--color-champagne);
+    border-color: var(--color-champagne);
+    color: var(--color-charcoal);
+}
+
+.hero .btn:hover {
+    background-color: transparent;
+    color: var(--color-champagne);
+}
+
+/* ========================================
+   RESPONSIVE HEADER AND HERO
+   ======================================== */
+
+@media (max-width: 768px) {
+    .header-content {
+        min-height: auto;
+        padding-top: 1.2rem;
+        padding-bottom: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 1rem;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem 1.5rem;
+    }
+
+    .hero 
+background:
+    linear-gradient(
+        90deg,
+        rgba(23, 20, 22, 0.82) 0%,
+        rgba(23, 20, 22, 0.55) 45%,
+        rgba(23, 20, 22, 0.05) 100%
+    ),
+    url("../images/banners/hero-editorial.png");
+
+background-size: cover;
+background-position: center 35%;
+background-repeat: no-repeat;
+
+    .hero h1 {
+        font-size: clamp(2.8rem, 12vw, 4.5rem);
+    }
+}
