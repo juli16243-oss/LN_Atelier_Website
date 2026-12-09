@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1000" viewBox="0 0 360 300">
+<rect width="360" height="300" fill="#F3EBDD"/>
+<g fill="#4A1829">
+<g id="ln-monogram">
+  <path d="M72 34 H137 C130 41 126 49 126 61 V195
+           C126 207 133 214 147 219
+           C124 221 102 221 78 219
+           C93 213 100 205 100 194 V60
+           C100 48 91 40 72 34 Z"/>
+  <path d="M140 35 C153 48 166 63 180 80
+           L266 183 V221 C252 209 239 195 226 180
+           L140 80 Z"/>
+  <path d="M126 181 C143 166 158 150 173 134
+           L194 159 C177 178 157 197 137 212
+           C128 218 117 221 102 221
+           C113 210 121 196 126 181 Z"/>
+</g>
+</g>
+<text x="180" y="263" text-anchor="middle" fill="#4A1829"
+ font-family="Cormorant Garamond, Georgia, serif" font-size="34"
+ font-weight="400" letter-spacing="2.8">LN ATELIER</text>
+<text x="180" y="288" text-anchor="middle" fill="#4A1829"
+ font-family="DM Sans, Arial, sans-serif" font-size="8.5"
+ font-weight="400" letter-spacing="2.1">DISEÑADA PARA LIDERAR.</text>
+</svg>

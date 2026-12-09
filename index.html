@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="LN ATELIER. Moda femenina diseñada para liderar. Descubre piezas que expresan elegancia, carácter y sofisticación.">
+    <meta name="description" content="LN ATELIER. Moda femenina contemporánea, sastrería y elegancia para mujeres que expresan su identidad con seguridad. Diseñada para liderar.">
+
+    <meta name="theme-color" content="#F3EBDD">
 
     <title>LN ATELIER | Diseñada para liderar</title>
 
@@ -15,7 +17,7 @@
 
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Stylesheet -->
+    <!-- Main stylesheet -->
     <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
@@ -25,45 +27,238 @@
     <header class="header">
         <div class="container header-content">
 
-            <a href="index.html" class="brand">
-                LN <span>ATELIER</span>
+            <!-- Temporary text logo: replace with master logo -->
+            <a href="index.html" class="brand" aria-label="LN ATELIER - Inicio">
+                LN
+                <span>ATELIER</span>
             </a>
 
-            <nav class="navigation">
-                <a href="index.html">Inicio</a>
+            <!-- Main navigation -->
+            <nav class="navigation" aria-label="Navegación principal">
+                <a href="index.html" aria-current="page">Inicio</a>
                 <a href="catalogo.html">Tienda</a>
                 <a href="#colecciones">Colecciones</a>
-                <a href="#nosotros">Nosotros</a>
+                <a href="#nosotros">Nuestra esencia</a>
             </nav>
 
-            <a href="carrito.html" class="cart-link">
+            <!-- Shopping bag -->
+            <a href="carrito.html" class="cart-link" aria-label="Ver bolsa de compras">
                 Bolsa <span class="cart-count">0</span>
             </a>
 
         </div>
     </header>
 
-    <!-- HERO -->
+
+    <!-- MAIN CONTENT -->
     <main>
-        <section class="hero">
+
+        <!-- HERO / BRAND CAMPAIGN -->
+        <section class="hero" aria-labelledby="hero-title">
+
             <div class="hero-content">
 
-                <p class="hero-eyebrow">LN ATELIER · MODA FEMENINA</p>
+                <p class="hero-eyebrow">
+                    LN ATELIER · MODERN PREMIUM
+                </p>
 
-                <h1>DISEÑADA PARA<br> LIDERAR.</h1>
+                <h1 id="hero-title">
+                    DISEÑADA PARA<br>
+                    LIDERAR.
+                </h1>
 
                 <p class="hero-description">
-                    Elegancia, carácter y sofisticación
-                    en cada detalle.
+                    Elegancia contemporánea, carácter y comodidad.
+                    Moda para expresar quién eres.
                 </p>
 
                 <a href="catalogo.html" class="btn">
-                    Descubrir colección
+                    Descubrir la colección
                 </a>
 
             </div>
+
         </section>
+
+
+        <!-- COLLECTION CATEGORIES -->
+        <section class="section categories-section" id="colecciones">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-eyebrow">EL UNIVERSO LN</p>
+
+                    <h2>
+                        Encuentra tu forma de liderar.
+                    </h2>
+
+                    <p>
+                        Piezas que combinan elegancia, estructura
+                        y comodidad para acompañarte en cada momento.
+                    </p>
+                </div>
+
+
+                <div class="categories-grid">
+
+                    <article class="category-card">
+                        <a href="catalogo.html?categoria=gabanes"
+                           aria-label="Descubrir gabanes">
+
+                            <div class="category-image category-image-coats">
+                                <span class="category-number">01</span>
+                            </div>
+
+                            <div class="category-info">
+                                <h3>Gabanes</h3>
+                                <span>Descubrir categoría →</span>
+                            </div>
+
+                        </a>
+                    </article>
+
+
+                    <article class="category-card">
+                        <a href="catalogo.html?categoria=blusas"
+                           aria-label="Descubrir blusas">
+
+                            <div class="category-image category-image-blouses">
+                                <span class="category-number">02</span>
+                            </div>
+
+                            <div class="category-info">
+                                <h3>Blusas</h3>
+                                <span>Descubrir categoría →</span>
+                            </div>
+
+                        </a>
+                    </article>
+
+
+                    <article class="category-card">
+                        <a href="catalogo.html?categoria=trajes"
+                           aria-label="Descubrir trajes">
+
+                            <div class="category-image category-image-suits">
+                                <span class="category-number">03</span>
+                            </div>
+
+                            <div class="category-info">
+                                <h3>Trajes</h3>
+                                <span>Descubrir categoría →</span>
+                            </div>
+
+                        </a>
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+                <!-- FEATURED PRODUCTS -->
+        <section class="section featured-products" id="destacados">
+
+            <div class="container">
+
+                <div class="section-heading">
+                    <p class="section-eyebrow">SELECCIÓN LN</p>
+
+                    <h2>Piezas para destacar.</h2>
+
+                    <p>
+                        Diseños que combinan sofisticación,
+                        comodidad y personalidad para acompañarte
+                        en cada momento.
+                    </p>
+                </div>
+
+                <div class="featured-products-grid">
+
+                    <!-- PRODUCTOS DESTACADOS -->
+<div class="products-carousel">
+
+    <button
+        class="carousel-arrow carousel-prev"
+        type="button"
+        aria-label="Productos anteriores">
+        ←
+    </button>
+
+   <div class="products-viewport">
+  <div class="products-track" id="featuredProducts">
+    <!-- Los productos se cargarán desde products.js -->
+    </div>
+    </div>
+
+    <button
+        class="carousel-arrow carousel-next"
+        type="button"
+        aria-label="Más productos">
+        →
+    </button>
+
+</div>
+
+        <!-- BRAND PHILOSOPHY -->
+        <section class="section brand-section" id="nosotros">
+
+            <div class="container brand-content">
+
+                <p class="section-eyebrow">LA MUJER LN</p>
+
+                <h2>
+                    La elegancia también es una forma de liderazgo.
+                </h2>
+
+                <p>
+                    Creemos en mujeres seguras, auténticas y determinadas.
+                    Mujeres que expresan su personalidad a través de lo que
+                    visten y encuentran en la elegancia una forma de identidad.
+                </p>
+
+                <p>
+                    Creamos moda femenina que une sofisticación,
+                    comodidad y carácter, porque sentirte bien con lo que
+                    llevas también es parte de tu poder.
+                </p>
+
+            </div>
+
+        </section>
+
     </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <p class="footer-name">LN ATELIER</p>
+                <p>DISEÑADA PARA LIDERAR.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="catalogo.html">Tienda</a>
+                <a href="#colecciones">Colecciones</a>
+                <a href="#nosotros">Nuestra esencia</a>
+                <a href="carrito.html">Bolsa de compras</a>
+            </div>
+
+            <p class="footer-copy">
+                © 2026 LN ATELIER. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+<script src="assets/js/products.js"></script>
+<script src="assets/js/main.js"></script>
 
 </body>
 </html>
